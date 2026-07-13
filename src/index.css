@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f3f4f6;
+  transition: all 0.3s ease;
+}
+
+/* Dark Mode */
+
+body.dark {
+  background: #111827;
+  color: white;
+}
+
+/* Smooth Scroll */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Buttons */
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Inputs */
+
+input,
+select {
+  outline: none;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1d4ed8;
+}
+
+/* Selection */
+
+::selection {
+  background: #2563eb;
+  color: white;
+}
